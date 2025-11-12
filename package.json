@@ -1,0 +1,27 @@
+{
+    "name": "type-config",
+    "version": "0.1.0",
+    "description": "Jelmerro's type config",
+    "keywords": [
+        "jsconfig",
+        "tsconfig",
+        "type-config"
+    ],
+    "homepage": "https://github.com/Jelmerro/type-config",
+    "repository": {
+        "url": "https://github.com/Jelmerro/type-config",
+        "type": "git"
+    },
+    "funding": "https://github.com/sponsors/Jelmerro/",
+    "license": "MIT",
+    "author": "Jelmer van Arnhem",
+    "type": "module",
+    "exports": "./tsconfig.json",
+    "scripts": {
+        "update": "npx -y jelmerro/nus"
+    },
+    "dependencies": {
+        "@types/node": "24.10.0",
+        "typescript": "5.9.3"
+    }
+}
